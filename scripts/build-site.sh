@@ -25,4 +25,6 @@ mkdir -p site/schema && cp schema/*.json site/schema/
 mkdir -p site/brand && cp brand/* site/brand/
 cp brand/favicon.ico site/favicon.ico 2>/dev/null || true
 touch site/.nojekyll
+# Custom domain for GitHub Pages.
+echo "platformontology.lol" > site/CNAME
 echo "site built: $(find site -type f | wc -l) files"
